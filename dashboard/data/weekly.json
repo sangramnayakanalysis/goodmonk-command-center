@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T18:56:26+00:00",
+  "generated_at": "2026-11-28T20:55:33+00:00",
   "best_page": {
     "page": "Protein PDP",
     "value": 51.35
@@ -14,7 +14,7 @@
   },
   "slowest_page": {
     "page": "Add to Cart",
-    "value": 15.71
+    "value": 15.72
   },
-  "incidents": 63
+  "incidents": 66
 }
