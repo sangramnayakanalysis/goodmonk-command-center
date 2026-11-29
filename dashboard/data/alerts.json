@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:34:01+00:00",
+  "generated_at": "2026-11-29T01:52:45+00:00",
   "open": [
     {
       "time": "2026-11-29T00:33:57+00:00",
@@ -304,6 +304,30 @@
   ],
   "resolved": [
     {
+      "time": "2026-11-29T01:52:41+00:00",
+      "severity": "Resolved",
+      "issue": "Checkout: Mobile PageSpeed 44/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves 1599.9KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-11-29T01:52:41+00:00",
+      "severity": "Resolved",
+      "issue": "Protein PDP: Mobile PageSpeed 49/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 44.0KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-11-29T01:52:40+00:00",
+      "severity": "Resolved",
+      "issue": "H50+ PDP: Mobile PageSpeed 39/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 44.1KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-11-29T01:52:39+00:00",
+      "severity": "Resolved",
+      "issue": "Homepage: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves 1474.8KB)",
+      "status": "Resolved"
+    },
+    {
       "time": "2026-11-28T20:55:29+00:00",
       "severity": "Resolved",
       "issue": "Protein PDP: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~1.7s / 1618.9KB)",
@@ -577,30 +601,6 @@
       "time": "2026-11-24T18:22:21+00:00",
       "severity": "Resolved",
       "issue": "H50+ PDP: Mobile PageSpeed 50/100 — Reduce unused CSS — assests-De2D39rz.css (saves 197.1KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-24T06:44:41+00:00",
-      "severity": "Resolved",
-      "issue": "Checkout: Mobile PageSpeed 46/100 — Reduce unused JavaScript — auth-components-es2im-Ke.js (saves 1568.8KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-24T06:44:40+00:00",
-      "severity": "Resolved",
-      "issue": "Protein PDP: Mobile PageSpeed 48/100 — Reduce unused JavaScript — auth-components-es2im-Ke.js (saves ~2.3s / 1612.7KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-24T06:44:39+00:00",
-      "severity": "Resolved",
-      "issue": "Family Nutrition Mix: Mobile PageSpeed 38/100 — Reduce unused CSS — assests-De2D39rz.css (saves 44.1KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-24T06:44:38+00:00",
-      "severity": "Resolved",
-      "issue": "H50+ PDP: Mobile PageSpeed 47/100 — Reduce unused JavaScript — auth-components-es2im-Ke.js (saves 1588.9KB)",
       "status": "Resolved"
     }
   ],
