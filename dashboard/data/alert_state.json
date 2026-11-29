@@ -26,6 +26,42 @@
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
+    },
+    "perf_critical:homepage": {
+      "first_seen": "2026-11-29T00:33:50.898136+00:00",
+      "last_seen": "2026-11-29T00:33:50.898136+00:00",
+      "last_sent": "2026-11-29T00:33:50.898136+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Homepage",
+      "detail": "Mobile PageSpeed 50/100 \u2014 Reduce unused JavaScript \u2014 auth-components-BlIkNqcM.js (saves 1474.8KB)"
+    },
+    "perf_critical:h50": {
+      "first_seen": "2026-11-29T00:33:53.826398+00:00",
+      "last_seen": "2026-11-29T00:33:53.826398+00:00",
+      "last_sent": "2026-11-29T00:33:53.826398+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "H50+ PDP",
+      "detail": "Mobile PageSpeed 39/100 \u2014 Reduce unused CSS \u2014 assests-Bvel4tgS.css (saves 44.1KB)"
+    },
+    "perf_critical:protein": {
+      "first_seen": "2026-11-29T00:33:55.551253+00:00",
+      "last_seen": "2026-11-29T00:33:55.551253+00:00",
+      "last_sent": "2026-11-29T00:33:55.551253+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Protein PDP",
+      "detail": "Mobile PageSpeed 49/100 \u2014 Reduce unused CSS \u2014 assests-Bvel4tgS.css (saves 44.0KB)"
+    },
+    "perf_critical:checkout": {
+      "first_seen": "2026-11-29T00:33:56.871038+00:00",
+      "last_seen": "2026-11-29T00:33:56.871038+00:00",
+      "last_sent": "2026-11-29T00:33:56.871038+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Checkout",
+      "detail": "Mobile PageSpeed 44/100 \u2014 Reduce unused JavaScript \u2014 auth-components-BlIkNqcM.js (saves 1599.9KB)"
     }
   }
 }
