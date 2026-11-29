@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T08:43:23+00:00",
+  "generated_at": "2026-11-29T09:51:13+00:00",
   "site": "https://goodmonk.in",
   "summary": {
     "site_status": "DEGRADED",
@@ -7,7 +7,7 @@
     "healthy": 3,
     "warning": 0,
     "critical": 3,
-    "avg_load_time": 3.5,
+    "avg_load_time": 3.36,
     "health_score": 50
   },
   "health_table": [
@@ -15,49 +15,49 @@
       "page": "Homepage",
       "status": "PASS",
       "http": 200,
-      "load_time": 1.446,
+      "load_time": 1.473,
       "severity": "Healthy",
-      "last_checked": "2026-11-29T01:52:14+00:00"
+      "last_checked": "2026-11-29T09:50:44+00:00"
     },
     {
       "page": "Collection / Shop",
       "status": "PASS",
       "http": 200,
-      "load_time": 1.435,
+      "load_time": 1.084,
       "severity": "Healthy",
-      "last_checked": "2026-11-29T01:52:16+00:00"
+      "last_checked": "2026-11-29T09:50:45+00:00"
     },
     {
       "page": "H50+ PDP",
       "status": "FAILED",
       "http": 404,
-      "load_time": 0.722,
+      "load_time": 0.538,
       "severity": "Critical",
-      "last_checked": "2026-11-29T01:52:17+00:00"
+      "last_checked": "2026-11-29T09:50:47+00:00"
     },
     {
       "page": "Family Nutrition Mix",
       "status": "FAILED",
       "http": 404,
-      "load_time": 0.612,
+      "load_time": 0.477,
       "severity": "Critical",
-      "last_checked": "2026-11-29T01:52:20+00:00"
+      "last_checked": "2026-11-29T09:50:48+00:00"
     },
     {
       "page": "Add to Cart",
       "status": "FAILED",
       "http": 0,
-      "load_time": 15.59,
+      "load_time": 15.485,
       "severity": "Critical",
-      "last_checked": "2026-11-29T01:52:36+00:00"
+      "last_checked": "2026-11-29T09:51:04+00:00"
     },
     {
       "page": "Checkout Init",
       "status": "PASS",
       "http": 200,
-      "load_time": 1.217,
+      "load_time": 1.122,
       "severity": "Healthy",
-      "last_checked": "2026-11-29T01:52:38+00:00"
+      "last_checked": "2026-11-29T09:51:06+00:00"
     }
   ],
   "break_grid": [
