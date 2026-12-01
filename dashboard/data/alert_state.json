@@ -26,6 +26,51 @@
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
+    },
+    "perf_critical:homepage": {
+      "first_seen": "2026-12-01T10:48:43.433097+00:00",
+      "last_seen": "2026-12-01T10:48:43.433097+00:00",
+      "last_sent": "2026-12-01T10:48:43.433097+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Homepage",
+      "detail": "Mobile PageSpeed 43/100 \u2014 Reduce unused JavaScript \u2014 auth-components-BlIkNqcM.js (saves ~2.0s / 1598.9KB)"
+    },
+    "perf_critical:collection": {
+      "first_seen": "2026-12-01T10:48:45.651527+00:00",
+      "last_seen": "2026-12-01T10:48:45.651527+00:00",
+      "last_sent": "2026-12-01T10:48:45.651527+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Collection / Shop",
+      "detail": "Mobile PageSpeed 29/100 \u2014 Reduce unused JavaScript \u2014 auth-components-BlIkNqcM.js (saves ~1.8s / 1575.3KB)"
+    },
+    "perf_critical:h50": {
+      "first_seen": "2026-12-01T10:48:46.950509+00:00",
+      "last_seen": "2026-12-01T10:48:46.950509+00:00",
+      "last_sent": "2026-12-01T10:48:46.950509+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "H50+ PDP",
+      "detail": "Mobile PageSpeed 39/100 \u2014 Reduce unused CSS \u2014 assests-Bvel4tgS.css (saves 44.0KB)"
+    },
+    "perf_critical:protein": {
+      "first_seen": "2026-12-01T10:48:48.379185+00:00",
+      "last_seen": "2026-12-01T10:48:48.379185+00:00",
+      "last_sent": "2026-12-01T10:48:48.379185+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Protein PDP",
+      "detail": "Mobile PageSpeed 38/100 \u2014 Reduce unused CSS \u2014 assests-Bvel4tgS.css (saves 44.0KB)"
+    },
+    "perf_critical:checkout": {
+      "first_seen": "2026-12-01T10:48:49.555478+00:00",
+      "last_seen": "2026-12-01T10:48:49.555478+00:00",
+      "last_sent": "2026-12-01T10:48:49.555478+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Checkout",
+      "detail": "Mobile PageSpeed 50/100 \u2014 Reduce unused CSS \u2014 assests-Bvel4tgS.css (saves 43.7KB)"
     }
   }
 }
