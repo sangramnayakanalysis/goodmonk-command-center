@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T10:48:53+00:00",
+  "generated_at": "2026-12-01T11:29:01+00:00",
   "best_page": {
     "page": "H50+ PDP",
     "value": 48.74
@@ -10,11 +10,11 @@
   },
   "fastest_page": {
     "page": "Family Nutrition Mix",
-    "value": 0.61
+    "value": 0.63
   },
   "slowest_page": {
     "page": "Add to Cart",
-    "value": 15.68
+    "value": 15.7
   },
-  "incidents": 57
+  "incidents": 60
 }
