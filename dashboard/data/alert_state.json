@@ -2,57 +2,30 @@
   "open": {
     "http_error:h50": {
       "first_seen": "2026-06-24T08:34:16.671235+00:00",
-      "last_seen": "2026-12-04T07:30:12.298783+00:00",
-      "last_sent": "2026-12-04T07:30:12.298783+00:00",
-      "count": 1386,
+      "last_seen": "2026-12-04T16:21:45.108483+00:00",
+      "last_sent": "2026-12-04T16:21:45.108483+00:00",
+      "count": 1387,
       "severity": "Critical",
       "page": "H50+ PDP",
       "detail": "Load failure (HTTP 0, 0.0s)"
     },
     "atc_failed": {
       "first_seen": "2026-06-24T08:34:31.676715+00:00",
-      "last_seen": "2026-12-04T07:30:30.165402+00:00",
-      "last_sent": "2026-12-04T07:30:30.165402+00:00",
-      "count": 1386,
+      "last_seen": "2026-12-04T16:22:02.865794+00:00",
+      "last_sent": "2026-12-04T16:22:02.865794+00:00",
+      "count": 1387,
       "severity": "Critical",
       "page": "Add to Cart",
       "detail": "Add to Cart step failed"
     },
     "http_error:fnm": {
       "first_seen": "2026-08-25T06:42:09.162426+00:00",
-      "last_seen": "2026-12-04T07:30:13.456961+00:00",
-      "last_sent": "2026-12-04T07:30:13.456961+00:00",
-      "count": 528,
+      "last_seen": "2026-12-04T16:21:46.362141+00:00",
+      "last_sent": "2026-12-04T16:21:46.362141+00:00",
+      "count": 529,
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
-    },
-    "perf_critical:fnm": {
-      "first_seen": "2026-12-04T07:53:02.388355+00:00",
-      "last_seen": "2026-12-04T07:53:02.388355+00:00",
-      "last_sent": "2026-12-04T07:53:02.388355+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Family Nutrition Mix",
-      "detail": "Mobile PageSpeed 50/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves 1630.1KB)"
-    },
-    "perf_critical:protein": {
-      "first_seen": "2026-12-04T07:53:03.678007+00:00",
-      "last_seen": "2026-12-04T07:53:03.678007+00:00",
-      "last_sent": "2026-12-04T07:53:03.678007+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Protein PDP",
-      "detail": "Mobile PageSpeed 48/100 \u2014 Reduce unused CSS \u2014 assests-C7Z8OEag.css (saves 45.1KB)"
-    },
-    "perf_critical:checkout": {
-      "first_seen": "2026-12-04T07:53:04.761550+00:00",
-      "last_seen": "2026-12-04T07:53:04.761550+00:00",
-      "last_sent": "2026-12-04T07:53:04.761550+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Checkout",
-      "detail": "Mobile PageSpeed 37/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves 1584.2KB)"
     }
   }
 }
