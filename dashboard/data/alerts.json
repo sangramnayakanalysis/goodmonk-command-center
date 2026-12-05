@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T23:54:35+00:00",
+  "generated_at": "2026-12-05T04:37:28+00:00",
   "open": [
     {
       "time": "2026-12-04T23:54:31+00:00",
@@ -304,6 +304,30 @@
   ],
   "resolved": [
     {
+      "time": "2026-12-05T04:37:25+00:00",
+      "severity": "Resolved",
+      "issue": "Checkout: Mobile PageSpeed 45/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1583.6KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-05T04:37:24+00:00",
+      "severity": "Resolved",
+      "issue": "Protein PDP: Mobile PageSpeed 33/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1629.8KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-05T04:37:23+00:00",
+      "severity": "Resolved",
+      "issue": "Collection / Shop: Mobile PageSpeed 46/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1582.9KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-05T04:37:22+00:00",
+      "severity": "Resolved",
+      "issue": "Homepage: Mobile PageSpeed 37/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1588.3KB)",
+      "status": "Resolved"
+    },
+    {
       "time": "2026-12-04T23:26:28+00:00",
       "severity": "Resolved",
       "issue": "Checkout: Mobile PageSpeed 46/100 — Reduce unused CSS — assests-C7Z8OEag.css (saves 44.8KB)",
@@ -577,30 +601,6 @@
       "time": "2026-11-28T20:55:29+00:00",
       "severity": "Resolved",
       "issue": "Protein PDP: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~1.7s / 1618.9KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-28T20:55:29+00:00",
-      "severity": "Resolved",
-      "issue": "Family Nutrition Mix: Mobile PageSpeed 46/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 44.0KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-28T20:55:28+00:00",
-      "severity": "Resolved",
-      "issue": "H50+ PDP: Mobile PageSpeed 38/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 44.0KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-28T20:55:27+00:00",
-      "severity": "Resolved",
-      "issue": "Homepage: Mobile PageSpeed 43/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves 1573.1KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-11-28T13:11:33+00:00",
-      "severity": "Resolved",
-      "issue": "Checkout: Mobile PageSpeed 41/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves 1573.1KB)",
       "status": "Resolved"
     }
   ],
