@@ -1,6 +1,30 @@
 {
-  "generated_at": "2026-12-05T13:47:07+00:00",
+  "generated_at": "2026-12-05T17:09:18+00:00",
   "open": [
+    {
+      "time": "2026-12-05T17:09:16+00:00",
+      "severity": "Critical",
+      "issue": "Checkout: Mobile PageSpeed 42/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1583.3KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-05T17:09:15+00:00",
+      "severity": "Critical",
+      "issue": "Protein PDP: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves ~1.8s / 1629.4KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-05T17:09:13+00:00",
+      "severity": "Critical",
+      "issue": "Collection / Shop: Mobile PageSpeed 45/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1608.9KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-05T17:09:11+00:00",
+      "severity": "Critical",
+      "issue": "Homepage: Mobile PageSpeed 36/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1584.0KB)",
+      "status": "Open"
+    },
     {
       "time": "2026-12-05T07:33:55+00:00",
       "severity": "Critical",
@@ -275,30 +299,6 @@
       "time": "2026-11-29T08:43:15+00:00",
       "severity": "Critical",
       "issue": "Collection / Shop: Mobile PageSpeed 36/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~2.1s / 1571.4KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T08:43:12+00:00",
-      "severity": "Critical",
-      "issue": "Homepage: Mobile PageSpeed 38/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 43.8KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T00:33:57+00:00",
-      "severity": "Critical",
-      "issue": "Checkout: Mobile PageSpeed 44/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves 1599.9KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T00:33:56+00:00",
-      "severity": "Critical",
-      "issue": "Protein PDP: Mobile PageSpeed 49/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 44.0KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T00:33:54+00:00",
-      "severity": "Critical",
-      "issue": "H50+ PDP: Mobile PageSpeed 39/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 44.1KB)",
       "status": "Open"
     }
   ],
@@ -604,5 +604,5 @@
       "status": "Resolved"
     }
   ],
-  "critical_count": 5167
+  "critical_count": 5171
 }
