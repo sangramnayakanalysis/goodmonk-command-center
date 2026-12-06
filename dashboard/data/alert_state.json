@@ -2,57 +2,30 @@
   "open": {
     "http_error:h50": {
       "first_seen": "2026-06-24T08:34:16.671235+00:00",
-      "last_seen": "2026-12-06T11:23:23.441199+00:00",
-      "last_sent": "2026-12-06T11:23:23.441199+00:00",
-      "count": 1393,
+      "last_seen": "2026-12-06T19:27:23.136668+00:00",
+      "last_sent": "2026-12-06T19:27:23.136668+00:00",
+      "count": 1394,
       "severity": "Critical",
       "page": "H50+ PDP",
       "detail": "Load failure (HTTP 0, 0.0s)"
     },
     "atc_failed": {
       "first_seen": "2026-06-24T08:34:31.676715+00:00",
-      "last_seen": "2026-12-06T11:23:41.357906+00:00",
-      "last_sent": "2026-12-06T11:23:41.357906+00:00",
-      "count": 1393,
+      "last_seen": "2026-12-06T19:27:41.275496+00:00",
+      "last_sent": "2026-12-06T19:27:41.275496+00:00",
+      "count": 1394,
       "severity": "Critical",
       "page": "Add to Cart",
       "detail": "Add to Cart step failed"
     },
     "http_error:fnm": {
       "first_seen": "2026-08-25T06:42:09.162426+00:00",
-      "last_seen": "2026-12-06T11:23:25.099384+00:00",
-      "last_sent": "2026-12-06T11:23:25.099384+00:00",
-      "count": 535,
+      "last_seen": "2026-12-06T19:27:24.442288+00:00",
+      "last_sent": "2026-12-06T19:27:24.442288+00:00",
+      "count": 536,
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
-    },
-    "perf_critical:homepage": {
-      "first_seen": "2026-12-06T17:05:08.952303+00:00",
-      "last_seen": "2026-12-06T17:05:08.952303+00:00",
-      "last_sent": "2026-12-06T17:05:08.952303+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Homepage",
-      "detail": "Mobile PageSpeed 37/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves 1583.7KB)"
-    },
-    "perf_critical:collection": {
-      "first_seen": "2026-12-06T17:05:11.352612+00:00",
-      "last_seen": "2026-12-06T17:05:11.352612+00:00",
-      "last_sent": "2026-12-06T17:05:11.352612+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Collection / Shop",
-      "detail": "Mobile PageSpeed 36/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves ~0.6s / 1582.5KB)"
-    },
-    "perf_critical:h50": {
-      "first_seen": "2026-12-06T17:05:12.668037+00:00",
-      "last_seen": "2026-12-06T17:05:12.668037+00:00",
-      "last_sent": "2026-12-06T17:05:12.668037+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "H50+ PDP",
-      "detail": "Mobile PageSpeed 50/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves 1608.6KB)"
     }
   }
 }
