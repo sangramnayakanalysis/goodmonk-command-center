@@ -26,6 +26,33 @@
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
+    },
+    "perf_critical:homepage": {
+      "first_seen": "2026-12-06T17:05:08.952303+00:00",
+      "last_seen": "2026-12-06T17:05:08.952303+00:00",
+      "last_sent": "2026-12-06T17:05:08.952303+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Homepage",
+      "detail": "Mobile PageSpeed 37/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves 1583.7KB)"
+    },
+    "perf_critical:collection": {
+      "first_seen": "2026-12-06T17:05:11.352612+00:00",
+      "last_seen": "2026-12-06T17:05:11.352612+00:00",
+      "last_sent": "2026-12-06T17:05:11.352612+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Collection / Shop",
+      "detail": "Mobile PageSpeed 36/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves ~0.6s / 1582.5KB)"
+    },
+    "perf_critical:h50": {
+      "first_seen": "2026-12-06T17:05:12.668037+00:00",
+      "last_seen": "2026-12-06T17:05:12.668037+00:00",
+      "last_sent": "2026-12-06T17:05:12.668037+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "H50+ PDP",
+      "detail": "Mobile PageSpeed 50/100 \u2014 Reduce unused JavaScript \u2014 auth-components-DKbeZ29Z.js (saves 1608.6KB)"
     }
   }
 }
