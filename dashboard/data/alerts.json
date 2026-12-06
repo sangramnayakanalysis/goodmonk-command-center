@@ -1,6 +1,24 @@
 {
-  "generated_at": "2026-12-06T02:47:49+00:00",
+  "generated_at": "2026-12-06T07:21:49+00:00",
   "open": [
+    {
+      "time": "2026-12-06T07:21:44+00:00",
+      "severity": "Critical",
+      "issue": "Protein PDP: Mobile PageSpeed 38/100 — Reduce unused CSS — assests-C7Z8OEag.css (saves 45.1KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-06T07:21:42+00:00",
+      "severity": "Critical",
+      "issue": "Collection / Shop: Mobile PageSpeed 40/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1583.9KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-06T07:21:39+00:00",
+      "severity": "Critical",
+      "issue": "Homepage: Mobile PageSpeed 42/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves ~0.1s / 1583.3KB)",
+      "status": "Open"
+    },
     {
       "time": "2026-12-05T23:15:28+00:00",
       "severity": "Critical",
@@ -281,24 +299,6 @@
       "time": "2026-11-29T17:46:29+00:00",
       "severity": "Critical",
       "issue": "Checkout: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~0.1s / 1599.1KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T17:46:28+00:00",
-      "severity": "Critical",
-      "issue": "Protein PDP: Mobile PageSpeed 44/100 — Reduce unused CSS — assests-Bvel4tgS.css (saves 197.7KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T17:46:27+00:00",
-      "severity": "Critical",
-      "issue": "Family Nutrition Mix: Mobile PageSpeed 36/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~0.9s / 1593.9KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-11-29T17:46:25+00:00",
-      "severity": "Critical",
-      "issue": "H50+ PDP: Mobile PageSpeed 48/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~1.1s / 1619.9KB)",
       "status": "Open"
     }
   ],
@@ -604,5 +604,5 @@
       "status": "Resolved"
     }
   ],
-  "critical_count": 5175
+  "critical_count": 5178
 }
