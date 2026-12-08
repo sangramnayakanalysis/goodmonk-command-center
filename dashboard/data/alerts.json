@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-07T23:52:07+00:00",
+  "generated_at": "2026-12-08T07:39:06+00:00",
   "open": [
+    {
+      "time": "2026-12-08T07:39:03+00:00",
+      "severity": "Critical",
+      "issue": "Checkout: Mobile PageSpeed 36/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1584.2KB)",
+      "status": "Open"
+    },
     {
       "time": "2026-12-07T21:48:34+00:00",
       "severity": "Critical",
@@ -293,12 +299,6 @@
       "time": "2026-12-01T10:48:46+00:00",
       "severity": "Critical",
       "issue": "Collection / Shop: Mobile PageSpeed 29/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~1.8s / 1575.3KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-12-01T10:48:43+00:00",
-      "severity": "Critical",
-      "issue": "Homepage: Mobile PageSpeed 43/100 — Reduce unused JavaScript — auth-components-BlIkNqcM.js (saves ~2.0s / 1598.9KB)",
       "status": "Open"
     }
   ],
@@ -604,5 +604,5 @@
       "status": "Resolved"
     }
   ],
-  "critical_count": 5189
+  "critical_count": 5190
 }
