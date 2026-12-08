@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T20:20:13+00:00",
+  "generated_at": "2026-12-08T21:45:28+00:00",
   "best_page": {
     "page": "H50+ PDP",
     "value": 54.87
@@ -14,7 +14,7 @@
   },
   "slowest_page": {
     "page": "Add to Cart",
-    "value": 15.69
+    "value": 15.7
   },
-  "incidents": 45
+  "incidents": 48
 }
