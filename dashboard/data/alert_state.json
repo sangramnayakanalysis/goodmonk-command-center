@@ -2,27 +2,27 @@
   "open": {
     "http_error:h50": {
       "first_seen": "2026-06-24T08:34:16.671235+00:00",
-      "last_seen": "2026-12-10T09:23:16.700697+00:00",
-      "last_sent": "2026-12-10T09:23:16.700697+00:00",
-      "count": 1402,
+      "last_seen": "2026-12-11T02:48:47.328707+00:00",
+      "last_sent": "2026-12-11T02:48:47.328707+00:00",
+      "count": 1403,
       "severity": "Critical",
       "page": "H50+ PDP",
       "detail": "Load failure (HTTP 0, 0.0s)"
     },
     "atc_failed": {
       "first_seen": "2026-06-24T08:34:31.676715+00:00",
-      "last_seen": "2026-12-10T09:23:35.025341+00:00",
-      "last_sent": "2026-12-10T09:23:35.025341+00:00",
-      "count": 1402,
+      "last_seen": "2026-12-11T02:49:05.750540+00:00",
+      "last_sent": "2026-12-11T02:49:05.750540+00:00",
+      "count": 1403,
       "severity": "Critical",
       "page": "Add to Cart",
       "detail": "Add to Cart step failed"
     },
     "http_error:fnm": {
       "first_seen": "2026-08-25T06:42:09.162426+00:00",
-      "last_seen": "2026-12-10T09:23:18.237009+00:00",
-      "last_sent": "2026-12-10T09:23:18.237009+00:00",
-      "count": 544,
+      "last_seen": "2026-12-11T02:48:49.010042+00:00",
+      "last_sent": "2026-12-11T02:48:49.010042+00:00",
+      "count": 545,
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
