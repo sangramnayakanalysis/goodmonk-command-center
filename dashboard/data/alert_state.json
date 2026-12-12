@@ -2,48 +2,30 @@
   "open": {
     "http_error:h50": {
       "first_seen": "2026-06-24T08:34:16.671235+00:00",
-      "last_seen": "2026-12-11T19:00:02.713132+00:00",
-      "last_sent": "2026-12-11T19:00:02.713132+00:00",
-      "count": 1404,
+      "last_seen": "2026-12-12T10:04:08.343162+00:00",
+      "last_sent": "2026-12-12T10:04:08.343162+00:00",
+      "count": 1405,
       "severity": "Critical",
       "page": "H50+ PDP",
       "detail": "Load failure (HTTP 0, 0.0s)"
     },
     "atc_failed": {
       "first_seen": "2026-06-24T08:34:31.676715+00:00",
-      "last_seen": "2026-12-11T19:00:21.389629+00:00",
-      "last_sent": "2026-12-11T19:00:21.389629+00:00",
-      "count": 1404,
+      "last_seen": "2026-12-12T10:04:27.487928+00:00",
+      "last_sent": "2026-12-12T10:04:27.487928+00:00",
+      "count": 1405,
       "severity": "Critical",
       "page": "Add to Cart",
       "detail": "Add to Cart step failed"
     },
     "http_error:fnm": {
       "first_seen": "2026-08-25T06:42:09.162426+00:00",
-      "last_seen": "2026-12-11T19:00:04.407066+00:00",
-      "last_sent": "2026-12-11T19:00:04.407066+00:00",
-      "count": 546,
+      "last_seen": "2026-12-12T10:04:10.358406+00:00",
+      "last_sent": "2026-12-12T10:04:10.358406+00:00",
+      "count": 547,
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
-    },
-    "perf_critical:homepage": {
-      "first_seen": "2026-12-11T20:47:28.548455+00:00",
-      "last_seen": "2026-12-11T20:47:28.548455+00:00",
-      "last_sent": "2026-12-11T20:47:28.548455+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Homepage",
-      "detail": "Mobile PageSpeed 49/100 \u2014 Reduce unused JavaScript \u2014 auth-components-Xj1Ab1J7.js (saves 1603.1KB)"
-    },
-    "perf_critical:protein": {
-      "first_seen": "2026-12-11T20:47:31.629680+00:00",
-      "last_seen": "2026-12-11T20:47:31.629680+00:00",
-      "last_sent": "2026-12-11T20:47:31.629680+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Protein PDP",
-      "detail": "Mobile PageSpeed 46/100 \u2014 Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.5KB)"
     }
   }
 }
