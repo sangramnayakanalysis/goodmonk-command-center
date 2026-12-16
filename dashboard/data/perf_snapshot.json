@@ -1,22 +1,22 @@
 {
-  "ran_at": "2026-12-16T01:05:35+00:00",
+  "ran_at": "2026-12-16T12:21:28+00:00",
   "pages": [
     {
       "page": "homepage",
       "name": "Homepage",
-      "mobile_score": 69,
-      "desktop_score": 70,
-      "lcp_ms": 3752,
-      "cls": 0.004,
-      "inp_ms": 591,
-      "ttfb_ms": 17,
-      "total_kb": 5096.1,
-      "image_kb": 762.6,
+      "mobile_score": 56,
+      "desktop_score": 77,
+      "lcp_ms": 4952,
+      "cls": 0.0,
+      "inp_ms": 830,
+      "ttfb_ms": 22,
+      "total_kb": 5036.0,
+      "image_kb": 762.7,
       "image_ratio": 0.15,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-gzzahUHr.js (saves 1594.5KB)",
+        "Reduce unused JavaScript \u2014 auth-components-CD1y132s.js (saves 1568.0KB)",
         "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.2KB)",
-        "Avoid enormous network payloads \u2014 auth-components-gzzahUHr.js"
+        "Avoid enormous network payloads \u2014 auth-components-CD1y132s.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -24,19 +24,19 @@
     {
       "page": "collection",
       "name": "Collection / Shop",
-      "mobile_score": 54,
-      "desktop_score": 90,
-      "lcp_ms": 4877,
-      "cls": 0.009,
-      "inp_ms": 1137,
-      "ttfb_ms": 14,
-      "total_kb": 4585.0,
-      "image_kb": 384.3,
+      "mobile_score": 60,
+      "desktop_score": 49,
+      "lcp_ms": 4981,
+      "cls": 0.0,
+      "inp_ms": 566,
+      "ttfb_ms": 12,
+      "total_kb": 4736.0,
+      "image_kb": 383.6,
       "image_ratio": 0.08,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-gzzahUHr.js (saves 1567.7KB)",
+        "Reduce unused JavaScript \u2014 auth-components-CD1y132s.js (saves 1593.6KB)",
         "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.4KB)",
-        "Avoid enormous network payloads \u2014 auth-components-gzzahUHr.js"
+        "Avoid enormous network payloads \u2014 auth-components-CD1y132s.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -44,19 +44,19 @@
     {
       "page": "h50",
       "name": "H50+ PDP",
-      "mobile_score": 63,
-      "desktop_score": 69,
-      "lcp_ms": 6054,
-      "cls": 0.009,
-      "inp_ms": 445,
-      "ttfb_ms": 13,
-      "total_kb": 4516.7,
+      "mobile_score": 68,
+      "desktop_score": 70,
+      "lcp_ms": 5956,
+      "cls": 0.0,
+      "inp_ms": 262,
+      "ttfb_ms": 12,
+      "total_kb": 4293.8,
       "image_kb": 197.5,
-      "image_ratio": 0.04,
+      "image_ratio": 0.05,
       "top_issues": [
-        "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.5KB)",
-        "Reduce unused JavaScript \u2014 auth-components-gzzahUHr.js (saves ~0.7s / 1614.2KB)",
-        "Avoid enormous network payloads \u2014 auth-components-gzzahUHr.js"
+        "Reduce unused JavaScript \u2014 auth-components-CD1y132s.js (saves ~0.6s / 1614.5KB)",
+        "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves ~0.1s / 45.5KB)",
+        "Avoid enormous network payloads \u2014 auth-components-CD1y132s.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -64,19 +64,19 @@
     {
       "page": "fnm",
       "name": "Family Nutrition Mix",
-      "mobile_score": 55,
-      "desktop_score": 69,
-      "lcp_ms": 6302,
-      "cls": 0.0,
-      "inp_ms": 750,
-      "ttfb_ms": 14,
-      "total_kb": 4415.4,
+      "mobile_score": 48,
+      "desktop_score": 90,
+      "lcp_ms": 6263,
+      "cls": 0.009,
+      "inp_ms": 1346,
+      "ttfb_ms": 13,
+      "total_kb": 4557.9,
       "image_kb": 197.5,
       "image_ratio": 0.04,
       "top_issues": [
         "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.5KB)",
-        "Reduce unused JavaScript \u2014 auth-components-gzzahUHr.js (saves ~0.6s / 1614.3KB)",
-        "Avoid enormous network payloads \u2014 auth-components-gzzahUHr.js"
+        "Reduce unused JavaScript \u2014 auth-components-CD1y132s.js (saves ~0.5s / 1613.9KB)",
+        "Avoid enormous network payloads \u2014 auth-components-CD1y132s.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -84,19 +84,19 @@
     {
       "page": "protein",
       "name": "Protein PDP",
-      "mobile_score": 88,
-      "desktop_score": 79,
-      "lcp_ms": 1972,
+      "mobile_score": 49,
+      "desktop_score": 61,
+      "lcp_ms": 6377,
       "cls": 0.0,
-      "inp_ms": 302,
-      "ttfb_ms": 12,
-      "total_kb": 4545.6,
-      "image_kb": 197.5,
+      "inp_ms": 1222,
+      "ttfb_ms": 11,
+      "total_kb": 4414.5,
+      "image_kb": 196.8,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-gzzahUHr.js (saves 1614.0KB)",
-        "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.5KB)",
-        "Avoid enormous network payloads \u2014 auth-components-gzzahUHr.js"
+        "Reduce unused JavaScript \u2014 auth-components-CD1y132s.js (saves ~0.8s / 1589.3KB)",
+        "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves ~0.1s / 45.5KB)",
+        "Avoid enormous network payloads \u2014 auth-components-CD1y132s.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -104,19 +104,19 @@
     {
       "page": "checkout",
       "name": "Checkout",
-      "mobile_score": 37,
-      "desktop_score": 74,
-      "lcp_ms": 9376,
+      "mobile_score": 34,
+      "desktop_score": 78,
+      "lcp_ms": 9434,
       "cls": 0.0,
-      "inp_ms": 1757,
-      "ttfb_ms": 16,
-      "total_kb": 6749.5,
-      "image_kb": 773.9,
-      "image_ratio": 0.11,
+      "inp_ms": 4656,
+      "ttfb_ms": 17,
+      "total_kb": 6649.4,
+      "image_kb": 780.8,
+      "image_ratio": 0.12,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-gzzahUHr.js (saves 1568.5KB)",
+        "Reduce unused JavaScript \u2014 auth-components-CD1y132s.js (saves 1568.1KB)",
         "Reduce unused CSS \u2014 assests-Cl_TUQui.css (saves 45.2KB)",
-        "Avoid enormous network payloads \u2014 auth-components-gzzahUHr.js"
+        "Avoid enormous network payloads \u2014 auth-components-CD1y132s.js"
       ],
       "weight_flag": true,
       "image_flag": false
