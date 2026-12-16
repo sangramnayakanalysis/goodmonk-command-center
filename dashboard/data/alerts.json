@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T12:21:30+00:00",
+  "generated_at": "2026-12-16T19:35:04+00:00",
   "open": [
     {
       "time": "2026-12-16T12:21:28+00:00",
@@ -304,6 +304,24 @@
   ],
   "resolved": [
     {
+      "time": "2026-12-16T19:34:59+00:00",
+      "severity": "Resolved",
+      "issue": "Checkout: Mobile PageSpeed 34/100 — Reduce unused JavaScript — auth-components-CD1y132s.js (saves 1568.1KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-16T19:34:58+00:00",
+      "severity": "Resolved",
+      "issue": "Protein PDP: Mobile PageSpeed 49/100 — Reduce unused JavaScript — auth-components-CD1y132s.js (saves ~0.8s / 1589.3KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-16T19:34:57+00:00",
+      "severity": "Resolved",
+      "issue": "Family Nutrition Mix: Mobile PageSpeed 48/100 — Reduce unused CSS — assests-Cl_TUQui.css (saves 45.5KB)",
+      "status": "Resolved"
+    },
+    {
       "time": "2026-12-16T09:25:56+00:00",
       "severity": "Resolved",
       "issue": "Checkout: Mobile PageSpeed 37/100 — Reduce unused JavaScript — auth-components-gzzahUHr.js (saves 1568.5KB)",
@@ -583,24 +601,6 @@
       "time": "2026-12-05T13:47:04+00:00",
       "severity": "Resolved",
       "issue": "Protein PDP: Mobile PageSpeed 43/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves ~0.1s / 1603.9KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-05T13:47:03+00:00",
-      "severity": "Resolved",
-      "issue": "Family Nutrition Mix: Mobile PageSpeed 46/100 — Reduce unused CSS — assests-C7Z8OEag.css (saves 45.1KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-05T04:37:25+00:00",
-      "severity": "Resolved",
-      "issue": "Checkout: Mobile PageSpeed 45/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1583.6KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-05T04:37:24+00:00",
-      "severity": "Resolved",
-      "issue": "Protein PDP: Mobile PageSpeed 33/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1629.8KB)",
       "status": "Resolved"
     }
   ],
