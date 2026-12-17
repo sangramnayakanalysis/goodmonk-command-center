@@ -1,22 +1,22 @@
 {
-  "ran_at": "2026-12-17T02:19:31+00:00",
+  "ran_at": "2026-12-17T09:40:50+00:00",
   "pages": [
     {
       "page": "homepage",
       "name": "Homepage",
-      "mobile_score": 57,
-      "desktop_score": 70,
-      "lcp_ms": 4981,
+      "mobile_score": 62,
+      "desktop_score": 80,
+      "lcp_ms": 5102,
       "cls": 0.0,
-      "inp_ms": 840,
-      "ttfb_ms": 15,
-      "total_kb": 5228.3,
-      "image_kb": 758.1,
-      "image_ratio": 0.14,
+      "inp_ms": 562,
+      "ttfb_ms": 14,
+      "total_kb": 5222.8,
+      "image_kb": 758.2,
+      "image_ratio": 0.15,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-rMlnXFF4.js (saves 1569.8KB)",
+        "Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves 1617.7KB)",
         "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.3KB)",
-        "Avoid enormous network payloads \u2014 auth-components-rMlnXFF4.js"
+        "Avoid enormous network payloads \u2014 auth-components-BwHkJCi3.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -24,19 +24,19 @@
     {
       "page": "collection",
       "name": "Collection / Shop",
-      "mobile_score": 70,
-      "desktop_score": 73,
-      "lcp_ms": 4981,
+      "mobile_score": 81,
+      "desktop_score": 89,
+      "lcp_ms": 3527,
       "cls": 0.0,
-      "inp_ms": 298,
-      "ttfb_ms": 14,
-      "total_kb": 4843.1,
+      "inp_ms": 240,
+      "ttfb_ms": 12,
+      "total_kb": 4860.7,
       "image_kb": 378.9,
       "image_ratio": 0.08,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-rMlnXFF4.js (saves 1615.7KB)",
+        "Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves 1617.4KB)",
         "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.5KB)",
-        "Avoid enormous network payloads \u2014 auth-components-rMlnXFF4.js"
+        "Avoid enormous network payloads \u2014 auth-components-BwHkJCi3.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -44,19 +44,19 @@
     {
       "page": "h50",
       "name": "H50+ PDP",
-      "mobile_score": 52,
-      "desktop_score": 69,
-      "lcp_ms": 6302,
+      "mobile_score": 88,
+      "desktop_score": 85,
+      "lcp_ms": 1999,
       "cls": 0.0,
-      "inp_ms": 918,
+      "inp_ms": 252,
       "ttfb_ms": 10,
-      "total_kb": 4397.6,
+      "total_kb": 4695.2,
       "image_kb": 197.5,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.5KB)",
-        "Reduce unused JavaScript \u2014 auth-components-rMlnXFF4.js (saves ~0.6s / 1611.1KB)",
-        "Avoid enormous network payloads \u2014 auth-components-rMlnXFF4.js"
+        "Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves 1638.3KB)",
+        "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.6KB)",
+        "Avoid enormous network payloads \u2014 auth-components-BwHkJCi3.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -64,19 +64,19 @@
     {
       "page": "fnm",
       "name": "Family Nutrition Mix",
-      "mobile_score": 50,
-      "desktop_score": 62,
-      "lcp_ms": 6302,
+      "mobile_score": 63,
+      "desktop_score": 91,
+      "lcp_ms": 6406,
       "cls": 0.0,
-      "inp_ms": 1182,
+      "inp_ms": 434,
       "ttfb_ms": 10,
-      "total_kb": 4430.3,
+      "total_kb": 4546.1,
       "image_kb": 197.5,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.6KB)",
-        "Reduce unused JavaScript \u2014 auth-components-rMlnXFF4.js (saves ~0.6s / 1610.5KB)",
-        "Avoid enormous network payloads \u2014 auth-components-rMlnXFF4.js"
+        "Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves ~0.6s / 1637.9KB)",
+        "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves ~0.1s / 45.6KB)",
+        "Avoid enormous network payloads \u2014 auth-components-BwHkJCi3.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -84,19 +84,19 @@
     {
       "page": "protein",
       "name": "Protein PDP",
-      "mobile_score": 54,
-      "desktop_score": 69,
-      "lcp_ms": 6304,
+      "mobile_score": 63,
+      "desktop_score": 84,
+      "lcp_ms": 6406,
       "cls": 0.0,
-      "inp_ms": 710,
-      "ttfb_ms": 10,
-      "total_kb": 4419.8,
-      "image_kb": 197.4,
+      "inp_ms": 375,
+      "ttfb_ms": 9,
+      "total_kb": 4571.2,
+      "image_kb": 197.5,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.6KB)",
-        "Reduce unused JavaScript \u2014 auth-components-rMlnXFF4.js (saves ~0.6s / 1610.8KB)",
-        "Avoid enormous network payloads \u2014 auth-components-rMlnXFF4.js"
+        "Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves ~0.8s / 1637.7KB)",
+        "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves ~0.1s / 45.6KB)",
+        "Avoid enormous network payloads \u2014 auth-components-BwHkJCi3.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -104,19 +104,19 @@
     {
       "page": "checkout",
       "name": "Checkout",
-      "mobile_score": 39,
-      "desktop_score": 79,
-      "lcp_ms": 9363,
+      "mobile_score": 48,
+      "desktop_score": 86,
+      "lcp_ms": 9442,
       "cls": 0.0,
-      "inp_ms": 1656,
-      "ttfb_ms": 15,
-      "total_kb": 6737.3,
-      "image_kb": 769.5,
+      "inp_ms": 630,
+      "ttfb_ms": 12,
+      "total_kb": 6818.5,
+      "image_kb": 776.3,
       "image_ratio": 0.11,
       "top_issues": [
-        "Reduce unused JavaScript \u2014 auth-components-rMlnXFF4.js (saves 1617.2KB)",
+        "Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves 1617.7KB)",
         "Reduce unused CSS \u2014 assests-BlbJtyqe.css (saves 45.3KB)",
-        "Avoid enormous network payloads \u2014 auth-components-rMlnXFF4.js"
+        "Avoid enormous network payloads \u2014 auth-components-BwHkJCi3.js"
       ],
       "weight_flag": true,
       "image_flag": false
