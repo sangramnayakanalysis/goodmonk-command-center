@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-17T14:32:09+00:00",
+  "generated_at": "2026-12-17T16:33:18+00:00",
   "open": [
+    {
+      "time": "2026-12-17T16:33:15+00:00",
+      "severity": "Critical",
+      "issue": "Checkout: Mobile PageSpeed 41/100 — Reduce unused JavaScript — auth-components-BwHkJCi3.js (saves 1617.7KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-17T16:33:13+00:00",
+      "severity": "Critical",
+      "issue": "H50+ PDP: Mobile PageSpeed 39/100 — Reduce unused CSS — assests-BlbJtyqe.css (saves 45.6KB)",
+      "status": "Open"
+    },
     {
       "time": "2026-12-17T09:40:50+00:00",
       "severity": "Critical",
@@ -287,18 +299,6 @@
       "time": "2026-12-05T23:15:28+00:00",
       "severity": "Critical",
       "issue": "Checkout: Mobile PageSpeed 49/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1584.5KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-12-05T23:15:26+00:00",
-      "severity": "Critical",
-      "issue": "Protein PDP: Mobile PageSpeed 43/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves ~0.1s / 1604.6KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-12-05T23:15:25+00:00",
-      "severity": "Critical",
-      "issue": "Family Nutrition Mix: Mobile PageSpeed 45/100 — Reduce unused CSS — assests-C7Z8OEag.css (saves 45.0KB)",
       "status": "Open"
     }
   ],
@@ -604,5 +604,5 @@
       "status": "Resolved"
     }
   ],
-  "critical_count": 5222
+  "critical_count": 5224
 }
