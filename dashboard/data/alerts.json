@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T02:19:33+00:00",
+  "generated_at": "2026-12-17T07:18:02+00:00",
   "open": [
     {
       "time": "2026-12-17T02:19:30+00:00",
@@ -304,6 +304,18 @@
   ],
   "resolved": [
     {
+      "time": "2026-12-17T07:17:59+00:00",
+      "severity": "Resolved",
+      "issue": "Checkout: Mobile PageSpeed 39/100 — Reduce unused JavaScript — auth-components-rMlnXFF4.js (saves 1617.2KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-17T07:17:58+00:00",
+      "severity": "Resolved",
+      "issue": "Family Nutrition Mix: Mobile PageSpeed 50/100 — Reduce unused CSS — assests-BlbJtyqe.css (saves 45.6KB)",
+      "status": "Resolved"
+    },
+    {
       "time": "2026-12-17T01:05:40+00:00",
       "severity": "Resolved",
       "issue": "Checkout: Mobile PageSpeed 40/100 — Reduce unused JavaScript — auth-components-rMlnXFF4.js (saves 1589.7KB)",
@@ -589,18 +601,6 @@
       "time": "2026-12-05T21:43:10+00:00",
       "severity": "Resolved",
       "issue": "Checkout: Mobile PageSpeed 42/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1583.3KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-05T21:43:08+00:00",
-      "severity": "Resolved",
-      "issue": "Protein PDP: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves ~1.8s / 1629.4KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-05T21:43:07+00:00",
-      "severity": "Resolved",
-      "issue": "Collection / Shop: Mobile PageSpeed 45/100 — Reduce unused JavaScript — auth-components-DKbeZ29Z.js (saves 1608.9KB)",
       "status": "Resolved"
     }
   ],
