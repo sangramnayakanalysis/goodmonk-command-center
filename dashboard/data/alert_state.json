@@ -26,6 +26,15 @@
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
+    },
+    "perf_critical:h50": {
+      "first_seen": "2026-12-18T14:59:53.814982+00:00",
+      "last_seen": "2026-12-18T14:59:53.814982+00:00",
+      "last_sent": "2026-12-18T14:59:53.814982+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "H50+ PDP",
+      "detail": "Mobile PageSpeed 40/100 \u2014 Reduce unused JavaScript \u2014 auth-components-BwHkJCi3.js (saves ~0.9s / 1685.1KB)"
     }
   }
 }
