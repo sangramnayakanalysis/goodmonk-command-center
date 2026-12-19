@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:00:37+00:00",
+  "generated_at": "2026-12-19T23:43:52+00:00",
   "best_page": {
     "page": "Collection / Shop",
     "value": 61.76
@@ -10,11 +10,11 @@
   },
   "fastest_page": {
     "page": "Family Nutrition Mix",
-    "value": 0.91
+    "value": 0.92
   },
   "slowest_page": {
     "page": "Add to Cart",
-    "value": 15.89
+    "value": 15.91
   },
-  "incidents": 66
+  "incidents": 69
 }
