@@ -1,131 +1,131 @@
 {
-  "generated_at": "2026-12-23T17:51:11+00:00",
+  "generated_at": "2026-12-23T20:39:43+00:00",
   "diagnostics": [
     {
-      "page": "Protein PDP",
-      "issue": "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves ~0.8s / 1701.4KB)",
+      "page": "Checkout",
+      "issue": "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1700.2KB)",
       "impact": "High",
       "fix": "Code-split and remove unused app/theme JS bundles.",
       "mobile_score": 38
     },
     {
-      "page": "Protein PDP",
-      "issue": "Reduce unused CSS — assests-BlbJtyqe.css (saves ~0.1s / 45.6KB)",
+      "page": "Checkout",
+      "issue": "Reduce unused CSS — assests-DiHULQWf.css (saves 45.4KB)",
       "impact": "High",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
       "mobile_score": 38
     },
     {
-      "page": "Protein PDP",
-      "issue": "Avoid enormous network payloads — auth-components-hThN-bsS.js",
+      "page": "Checkout",
+      "issue": "Avoid enormous network payloads — auth-components-Owmvo5VC.js",
       "impact": "High",
       "fix": "Review the PageSpeed opportunity detail for this page.",
       "mobile_score": 38
     },
     {
-      "page": "H50+ PDP",
-      "issue": "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves ~0.9s / 1702.3KB)",
-      "impact": "High",
-      "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 49
-    },
-    {
-      "page": "H50+ PDP",
-      "issue": "Reduce unused CSS — assests-BlbJtyqe.css (saves ~0.1s / 45.6KB)",
-      "impact": "High",
-      "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 49
-    },
-    {
-      "page": "H50+ PDP",
-      "issue": "Avoid enormous network payloads — auth-components-hThN-bsS.js",
-      "impact": "High",
-      "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 49
-    },
-    {
-      "page": "Checkout",
-      "issue": "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1704.7KB)",
+      "page": "Collection / Shop",
+      "issue": "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1699.2KB)",
       "impact": "Medium",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 51
-    },
-    {
-      "page": "Checkout",
-      "issue": "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.3KB)",
-      "impact": "Medium",
-      "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 51
-    },
-    {
-      "page": "Checkout",
-      "issue": "Avoid enormous network payloads — auth-components-hThN-bsS.js",
-      "impact": "Medium",
-      "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 51
+      "mobile_score": 52
     },
     {
       "page": "Collection / Shop",
-      "issue": "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1704.1KB)",
+      "issue": "Reduce unused CSS — assests-DiHULQWf.css (saves 45.5KB)",
       "impact": "Medium",
-      "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 53
+      "fix": "Purge unused theme CSS; split per-template stylesheets.",
+      "mobile_score": 52
     },
     {
       "page": "Collection / Shop",
-      "issue": "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.5KB)",
-      "impact": "Medium",
-      "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 53
-    },
-    {
-      "page": "Collection / Shop",
-      "issue": "Avoid enormous network payloads — auth-components-hThN-bsS.js",
+      "issue": "Avoid enormous network payloads — auth-components-Owmvo5VC.js",
       "impact": "Medium",
       "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 53
+      "mobile_score": 52
     },
     {
-      "page": "Homepage",
-      "issue": "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1705.0KB)",
+      "page": "Family Nutrition Mix",
+      "issue": "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves ~0.9s / 1745.6KB)",
       "impact": "Medium",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 61
-    },
-    {
-      "page": "Homepage",
-      "issue": "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.3KB)",
-      "impact": "Medium",
-      "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 61
-    },
-    {
-      "page": "Homepage",
-      "issue": "Avoid enormous network payloads — auth-components-hThN-bsS.js",
-      "impact": "Medium",
-      "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 61
+      "mobile_score": 52
     },
     {
       "page": "Family Nutrition Mix",
-      "issue": "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1701.3KB)",
+      "issue": "Reduce unused CSS — assests-DiHULQWf.css (saves ~0.1s / 45.7KB)",
+      "impact": "Medium",
+      "fix": "Purge unused theme CSS; split per-template stylesheets.",
+      "mobile_score": 52
+    },
+    {
+      "page": "Family Nutrition Mix",
+      "issue": "Avoid enormous network payloads — auth-components-Owmvo5VC.js",
+      "impact": "Medium",
+      "fix": "Review the PageSpeed opportunity detail for this page.",
+      "mobile_score": 52
+    },
+    {
+      "page": "H50+ PDP",
+      "issue": "Reduce unused CSS — assests-DiHULQWf.css (saves 136.0KB)",
+      "impact": "Medium",
+      "fix": "Purge unused theme CSS; split per-template stylesheets.",
+      "mobile_score": 64
+    },
+    {
+      "page": "H50+ PDP",
+      "issue": "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves ~0.9s / 1745.7KB)",
+      "impact": "Medium",
+      "fix": "Code-split and remove unused app/theme JS bundles.",
+      "mobile_score": 64
+    },
+    {
+      "page": "H50+ PDP",
+      "issue": "Avoid enormous network payloads — auth-components-Owmvo5VC.js",
+      "impact": "Medium",
+      "fix": "Review the PageSpeed opportunity detail for this page.",
+      "mobile_score": 64
+    },
+    {
+      "page": "Homepage",
+      "issue": "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1700.0KB)",
+      "impact": "Medium",
+      "fix": "Code-split and remove unused app/theme JS bundles.",
+      "mobile_score": 71
+    },
+    {
+      "page": "Homepage",
+      "issue": "Reduce unused CSS — assests-DiHULQWf.css (saves 45.3KB)",
+      "impact": "Medium",
+      "fix": "Purge unused theme CSS; split per-template stylesheets.",
+      "mobile_score": 71
+    },
+    {
+      "page": "Homepage",
+      "issue": "Avoid enormous network payloads — auth-components-Owmvo5VC.js",
+      "impact": "Medium",
+      "fix": "Review the PageSpeed opportunity detail for this page.",
+      "mobile_score": 71
+    },
+    {
+      "page": "Protein PDP",
+      "issue": "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1745.9KB)",
       "impact": "Low",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 88
+      "mobile_score": 81
     },
     {
-      "page": "Family Nutrition Mix",
-      "issue": "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.6KB)",
+      "page": "Protein PDP",
+      "issue": "Reduce unused CSS — assests-DiHULQWf.css (saves 45.7KB)",
       "impact": "Low",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 88
+      "mobile_score": 81
     },
     {
-      "page": "Family Nutrition Mix",
-      "issue": "Avoid enormous network payloads — auth-components-hThN-bsS.js",
+      "page": "Protein PDP",
+      "issue": "Avoid enormous network payloads — auth-components-Owmvo5VC.js",
       "impact": "Low",
       "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 88
+      "mobile_score": 81
     }
   ]
 }

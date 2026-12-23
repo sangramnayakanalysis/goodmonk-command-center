@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T17:51:11+00:00",
+  "generated_at": "2026-12-23T20:39:43+00:00",
   "benchmarks": {
     "lcp_ms": 2500,
     "cls": 0.1,
@@ -10,19 +10,19 @@
     {
       "page": "homepage",
       "name": "Homepage",
-      "mobile_score": 61,
-      "desktop_score": 78,
-      "lcp_ms": 5881,
+      "mobile_score": 71,
+      "desktop_score": 76,
+      "lcp_ms": 4081,
       "cls": 0.0,
-      "inp_ms": 426,
-      "ttfb_ms": 254,
-      "total_kb": 5633.2,
-      "image_kb": 756.7,
-      "image_ratio": 0.13,
+      "inp_ms": 320,
+      "ttfb_ms": 359,
+      "total_kb": 5577.9,
+      "image_kb": 756.9,
+      "image_ratio": 0.14,
       "top_issues": [
-        "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1705.0KB)",
-        "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.3KB)",
-        "Avoid enormous network payloads — auth-components-hThN-bsS.js"
+        "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1700.0KB)",
+        "Reduce unused CSS — assests-DiHULQWf.css (saves 45.3KB)",
+        "Avoid enormous network payloads — auth-components-Owmvo5VC.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -30,19 +30,19 @@
     {
       "page": "collection",
       "name": "Collection / Shop",
-      "mobile_score": 53,
-      "desktop_score": 65,
-      "lcp_ms": 5177,
+      "mobile_score": 52,
+      "desktop_score": 82,
+      "lcp_ms": 5252,
       "cls": 0.0,
-      "inp_ms": 1042,
-      "ttfb_ms": 179,
-      "total_kb": 5193.4,
-      "image_kb": 382.4,
-      "image_ratio": 0.07,
+      "inp_ms": 992,
+      "ttfb_ms": 302,
+      "total_kb": 5030.1,
+      "image_kb": 382.0,
+      "image_ratio": 0.08,
       "top_issues": [
-        "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1704.1KB)",
-        "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.5KB)",
-        "Avoid enormous network payloads — auth-components-hThN-bsS.js"
+        "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1699.2KB)",
+        "Reduce unused CSS — assests-DiHULQWf.css (saves 45.5KB)",
+        "Avoid enormous network payloads — auth-components-Owmvo5VC.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -50,19 +50,19 @@
     {
       "page": "h50",
       "name": "H50+ PDP",
-      "mobile_score": 49,
-      "desktop_score": 78,
-      "lcp_ms": 6977,
-      "cls": 0.0,
-      "inp_ms": 820,
-      "ttfb_ms": 239,
-      "total_kb": 4837.2,
-      "image_kb": 206.8,
+      "mobile_score": 64,
+      "desktop_score": 69,
+      "lcp_ms": 7202,
+      "cls": 0.004,
+      "inp_ms": 304,
+      "ttfb_ms": 193,
+      "total_kb": 4616.1,
+      "image_kb": 206.4,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves ~0.9s / 1702.3KB)",
-        "Reduce unused CSS — assests-BlbJtyqe.css (saves ~0.1s / 45.6KB)",
-        "Avoid enormous network payloads — auth-components-hThN-bsS.js"
+        "Reduce unused CSS — assests-DiHULQWf.css (saves 136.0KB)",
+        "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves ~0.9s / 1745.7KB)",
+        "Avoid enormous network payloads — auth-components-Owmvo5VC.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -70,19 +70,19 @@
     {
       "page": "fnm",
       "name": "Family Nutrition Mix",
-      "mobile_score": 88,
-      "desktop_score": 82,
-      "lcp_ms": 2113,
+      "mobile_score": 52,
+      "desktop_score": 68,
+      "lcp_ms": 6827,
       "cls": 0.0,
-      "inp_ms": 244,
-      "ttfb_ms": 220,
-      "total_kb": 4980.3,
-      "image_kb": 206.8,
+      "inp_ms": 777,
+      "ttfb_ms": 219,
+      "total_kb": 4882.6,
+      "image_kb": 206.4,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1701.3KB)",
-        "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.6KB)",
-        "Avoid enormous network payloads — auth-components-hThN-bsS.js"
+        "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves ~0.9s / 1745.6KB)",
+        "Reduce unused CSS — assests-DiHULQWf.css (saves ~0.1s / 45.7KB)",
+        "Avoid enormous network payloads — auth-components-Owmvo5VC.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -90,19 +90,19 @@
     {
       "page": "protein",
       "name": "Protein PDP",
-      "mobile_score": 38,
-      "desktop_score": 63,
-      "lcp_ms": 6902,
+      "mobile_score": 81,
+      "desktop_score": 60,
+      "lcp_ms": 2114,
       "cls": 0.0,
-      "inp_ms": 7511,
-      "ttfb_ms": 256,
-      "total_kb": 4648.2,
-      "image_kb": 206.8,
+      "inp_ms": 477,
+      "ttfb_ms": 265,
+      "total_kb": 4906.3,
+      "image_kb": 207.1,
       "image_ratio": 0.04,
       "top_issues": [
-        "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves ~0.8s / 1701.4KB)",
-        "Reduce unused CSS — assests-BlbJtyqe.css (saves ~0.1s / 45.6KB)",
-        "Avoid enormous network payloads — auth-components-hThN-bsS.js"
+        "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1745.9KB)",
+        "Reduce unused CSS — assests-DiHULQWf.css (saves 45.7KB)",
+        "Avoid enormous network payloads — auth-components-Owmvo5VC.js"
       ],
       "weight_flag": true,
       "image_flag": false
@@ -110,19 +110,19 @@
     {
       "page": "checkout",
       "name": "Checkout",
-      "mobile_score": 51,
-      "desktop_score": 64,
-      "lcp_ms": 9450,
+      "mobile_score": 38,
+      "desktop_score": 60,
+      "lcp_ms": 9387,
       "cls": 0.0,
-      "inp_ms": 508,
-      "ttfb_ms": 240,
-      "total_kb": 6958.0,
-      "image_kb": 767.9,
-      "image_ratio": 0.11,
+      "inp_ms": 1682,
+      "ttfb_ms": 218,
+      "total_kb": 6840.3,
+      "image_kb": 789.4,
+      "image_ratio": 0.12,
       "top_issues": [
-        "Reduce unused JavaScript — auth-components-hThN-bsS.js (saves 1704.7KB)",
-        "Reduce unused CSS — assests-BlbJtyqe.css (saves 45.3KB)",
-        "Avoid enormous network payloads — auth-components-hThN-bsS.js"
+        "Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1700.2KB)",
+        "Reduce unused CSS — assests-DiHULQWf.css (saves 45.4KB)",
+        "Avoid enormous network payloads — auth-components-Owmvo5VC.js"
       ],
       "weight_flag": true,
       "image_flag": false
