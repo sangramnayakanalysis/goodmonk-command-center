@@ -1,6 +1,18 @@
 {
-  "generated_at": "2026-12-23T22:16:06+00:00",
+  "generated_at": "2026-12-24T01:26:20+00:00",
   "open": [
+    {
+      "time": "2026-12-24T01:26:15+00:00",
+      "severity": "Critical",
+      "issue": "Collection / Shop: Mobile PageSpeed 48/100 — Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1699.5KB)",
+      "status": "Open"
+    },
+    {
+      "time": "2026-12-24T01:26:13+00:00",
+      "severity": "Critical",
+      "issue": "Homepage: Mobile PageSpeed 49/100 — Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1700.1KB)",
+      "status": "Open"
+    },
     {
       "time": "2026-12-23T20:39:41+00:00",
       "severity": "Critical",
@@ -287,18 +299,6 @@
       "time": "2026-12-15T05:00:55+00:00",
       "severity": "Critical",
       "issue": "Checkout: Mobile PageSpeed 45/100 — Reduce unused JavaScript — auth-components-Xj1Ab1J7.js (saves 1593.9KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-12-15T05:00:53+00:00",
-      "severity": "Critical",
-      "issue": "H50+ PDP: Mobile PageSpeed 36/100 — Reduce unused CSS — assests-Cl_TUQui.css (saves 45.5KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-12-14T07:45:58+00:00",
-      "severity": "Critical",
-      "issue": "Checkout: Mobile PageSpeed 39/100 — Reduce unused JavaScript — auth-components-Xj1Ab1J7.js (saves 1567.6KB)",
       "status": "Open"
     }
   ],
@@ -604,5 +604,5 @@
       "status": "Resolved"
     }
   ],
-  "critical_count": 5260
+  "critical_count": 5262
 }

@@ -26,6 +26,24 @@
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
+    },
+    "perf_critical:homepage": {
+      "first_seen": "2026-12-24T01:26:12.732640+00:00",
+      "last_seen": "2026-12-24T01:26:12.732640+00:00",
+      "last_sent": "2026-12-24T01:26:12.732640+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Homepage",
+      "detail": "Mobile PageSpeed 49/100 \u2014 Reduce unused JavaScript \u2014 auth-components-Owmvo5VC.js (saves 1700.1KB)"
+    },
+    "perf_critical:collection": {
+      "first_seen": "2026-12-24T01:26:15.000290+00:00",
+      "last_seen": "2026-12-24T01:26:15.000290+00:00",
+      "last_sent": "2026-12-24T01:26:15.000290+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Collection / Shop",
+      "detail": "Mobile PageSpeed 48/100 \u2014 Reduce unused JavaScript \u2014 auth-components-Owmvo5VC.js (saves 1699.5KB)"
     }
   }
 }
