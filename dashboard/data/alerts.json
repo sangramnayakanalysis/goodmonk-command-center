@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T16:26:10+00:00",
+  "generated_at": "2026-12-24T16:46:00+00:00",
   "open": [
     {
       "time": "2026-12-24T16:26:08+00:00",
@@ -304,6 +304,12 @@
   ],
   "resolved": [
     {
+      "time": "2026-12-24T16:45:55+00:00",
+      "severity": "Resolved",
+      "issue": "Checkout: Mobile PageSpeed 49/100 — Reduce unused JavaScript — auth-components-CXQS6nZm.js (saves 1699.9KB)",
+      "status": "Resolved"
+    },
+    {
       "time": "2026-12-24T09:28:17+00:00",
       "severity": "Resolved",
       "issue": "Checkout: Mobile PageSpeed 44/100 — Reduce unused JavaScript — auth-components-Owmvo5VC.js (saves 1726.2KB)",
@@ -595,12 +601,6 @@
       "time": "2026-12-16T19:34:59+00:00",
       "severity": "Resolved",
       "issue": "Checkout: Mobile PageSpeed 34/100 — Reduce unused JavaScript — auth-components-CD1y132s.js (saves 1568.1KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-16T19:34:58+00:00",
-      "severity": "Resolved",
-      "issue": "Protein PDP: Mobile PageSpeed 49/100 — Reduce unused JavaScript — auth-components-CD1y132s.js (saves ~0.8s / 1589.3KB)",
       "status": "Resolved"
     }
   ],
