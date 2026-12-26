@@ -1,6 +1,12 @@
 {
-  "generated_at": "2026-12-26T07:21:21+00:00",
+  "generated_at": "2026-12-26T09:47:47+00:00",
   "open": [
+    {
+      "time": "2026-12-26T09:47:45+00:00",
+      "severity": "Critical",
+      "issue": "Checkout: Mobile PageSpeed 39/100 — Reduce unused JavaScript — auth-components-CXQS6nZm.js (saves 1723.5KB)",
+      "status": "Open"
+    },
     {
       "time": "2026-12-25T22:49:50+00:00",
       "severity": "Critical",
@@ -293,12 +299,6 @@
       "time": "2026-12-17T21:12:04+00:00",
       "severity": "Critical",
       "issue": "Checkout: Mobile PageSpeed 38/100 — Reduce unused JavaScript — auth-components-BwHkJCi3.js (saves 1620.1KB)",
-      "status": "Open"
-    },
-    {
-      "time": "2026-12-17T16:33:15+00:00",
-      "severity": "Critical",
-      "issue": "Checkout: Mobile PageSpeed 41/100 — Reduce unused JavaScript — auth-components-BwHkJCi3.js (saves 1617.7KB)",
       "status": "Open"
     }
   ],
@@ -604,5 +604,5 @@
       "status": "Resolved"
     }
   ],
-  "critical_count": 5273
+  "critical_count": 5274
 }
