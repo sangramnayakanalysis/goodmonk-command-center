@@ -2,48 +2,30 @@
   "open": {
     "http_error:h50": {
       "first_seen": "2026-06-24T08:34:16.671235+00:00",
-      "last_seen": "2026-12-27T08:14:33.352340+00:00",
-      "last_sent": "2026-12-27T08:14:33.352340+00:00",
-      "count": 1460,
+      "last_seen": "2026-12-27T15:23:59.315339+00:00",
+      "last_sent": "2026-12-27T15:23:59.315339+00:00",
+      "count": 1461,
       "severity": "Critical",
       "page": "H50+ PDP",
       "detail": "Load failure (HTTP 0, 0.0s)"
     },
     "atc_failed": {
       "first_seen": "2026-06-24T08:34:31.676715+00:00",
-      "last_seen": "2026-12-27T08:14:51.429862+00:00",
-      "last_sent": "2026-12-27T08:14:51.429862+00:00",
-      "count": 1460,
+      "last_seen": "2026-12-27T15:24:18.380150+00:00",
+      "last_sent": "2026-12-27T15:24:18.380150+00:00",
+      "count": 1461,
       "severity": "Critical",
       "page": "Add to Cart",
       "detail": "Add to Cart step failed"
     },
     "http_error:fnm": {
       "first_seen": "2026-08-25T06:42:09.162426+00:00",
-      "last_seen": "2026-12-27T08:14:34.989024+00:00",
-      "last_sent": "2026-12-27T08:14:34.989024+00:00",
-      "count": 602,
+      "last_seen": "2026-12-27T15:24:01.495399+00:00",
+      "last_sent": "2026-12-27T15:24:01.495399+00:00",
+      "count": 603,
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
-    },
-    "perf_critical:homepage": {
-      "first_seen": "2026-12-27T14:30:33.323331+00:00",
-      "last_seen": "2026-12-27T14:30:33.323331+00:00",
-      "last_sent": "2026-12-27T14:30:33.323331+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Homepage",
-      "detail": "Mobile PageSpeed 48/100 \u2014 Reduce unused JavaScript \u2014 auth-components-CXQS6nZm.js (saves 1699.9KB)"
-    },
-    "perf_critical:fnm": {
-      "first_seen": "2026-12-27T14:30:36.747129+00:00",
-      "last_seen": "2026-12-27T14:30:36.747129+00:00",
-      "last_sent": "2026-12-27T14:30:36.747129+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Family Nutrition Mix",
-      "detail": "Mobile PageSpeed 46/100 \u2014 Reduce unused CSS \u2014 assests-DiHULQWf.css (saves 45.6KB)"
     }
   }
 }
