@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:05:25+00:00",
+  "generated_at": "2026-12-27T08:14:57+00:00",
   "open": [
     {
       "time": "2026-12-27T07:05:23+00:00",
@@ -304,6 +304,18 @@
   ],
   "resolved": [
     {
+      "time": "2026-12-27T08:14:54+00:00",
+      "severity": "Resolved",
+      "issue": "Checkout: Mobile PageSpeed 50/100 — Reduce unused JavaScript — auth-components-CXQS6nZm.js (saves 1678.8KB)",
+      "status": "Resolved"
+    },
+    {
+      "time": "2026-12-27T08:14:53+00:00",
+      "severity": "Resolved",
+      "issue": "H50+ PDP: Mobile PageSpeed 43/100 — Reduce unused JavaScript — auth-components-CXQS6nZm.js (saves ~0.9s / 1743.5KB)",
+      "status": "Resolved"
+    },
+    {
       "time": "2026-12-27T01:56:53+00:00",
       "severity": "Resolved",
       "issue": "Homepage: Mobile PageSpeed 46/100 — Reduce unused JavaScript — auth-components-CXQS6nZm.js (saves 1699.6KB)",
@@ -589,18 +601,6 @@
       "time": "2026-12-19T13:37:08+00:00",
       "severity": "Resolved",
       "issue": "Protein PDP: Mobile PageSpeed 45/100 — Reduce unused CSS — assests-BlbJtyqe.css (saves 45.6KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-19T13:37:07+00:00",
-      "severity": "Resolved",
-      "issue": "Family Nutrition Mix: Mobile PageSpeed 47/100 — Reduce unused CSS — assests-BlbJtyqe.css (saves 45.6KB)",
-      "status": "Resolved"
-    },
-    {
-      "time": "2026-12-19T07:34:14+00:00",
-      "severity": "Resolved",
-      "issue": "Checkout: Mobile PageSpeed 41/100 — Reduce unused JavaScript — auth-components-BwHkJCi3.js (saves 1639.0KB)",
       "status": "Resolved"
     }
   ],
