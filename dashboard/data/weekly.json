@@ -1,20 +1,20 @@
 {
-  "generated_at": "2026-12-29T17:11:18+00:00",
+  "generated_at": "2026-12-29T20:38:24+00:00",
   "best_page": {
     "page": "Family Nutrition Mix",
-    "value": 65.15
+    "value": 65.27
   },
   "worst_page": {
     "page": "Checkout",
-    "value": 50.56
+    "value": 50.46
   },
   "fastest_page": {
     "page": "Family Nutrition Mix",
-    "value": 0.95
+    "value": 0.93
   },
   "slowest_page": {
     "page": "Add to Cart",
-    "value": 15.94
+    "value": 15.91
   },
   "incidents": 87
 }
