@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T09:20:30+00:00",
+  "generated_at": "2026-12-31T10:29:05+00:00",
   "best_page": {
     "page": "Protein PDP",
     "value": 65.19
@@ -10,11 +10,11 @@
   },
   "fastest_page": {
     "page": "Family Nutrition Mix",
-    "value": 0.94
+    "value": 0.93
   },
   "slowest_page": {
     "page": "Add to Cart",
-    "value": 15.88
+    "value": 15.89
   },
   "incidents": 84
 }
