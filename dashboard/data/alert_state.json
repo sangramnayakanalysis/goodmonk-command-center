@@ -2,48 +2,30 @@
   "open": {
     "http_error:h50": {
       "first_seen": "2026-06-24T08:34:16.671235+00:00",
-      "last_seen": "2026-12-31T10:28:43.687626+00:00",
-      "last_sent": "2026-12-31T10:28:43.687626+00:00",
-      "count": 1475,
+      "last_seen": "2026-12-31T18:01:48.749793+00:00",
+      "last_sent": "2026-12-31T18:01:48.749793+00:00",
+      "count": 1476,
       "severity": "Critical",
       "page": "H50+ PDP",
       "detail": "Load failure (HTTP 0, 0.0s)"
     },
     "atc_failed": {
       "first_seen": "2026-06-24T08:34:31.676715+00:00",
-      "last_seen": "2026-12-31T10:29:01.696999+00:00",
-      "last_sent": "2026-12-31T10:29:01.696999+00:00",
-      "count": 1475,
+      "last_seen": "2026-12-31T18:02:07.834800+00:00",
+      "last_sent": "2026-12-31T18:02:07.834800+00:00",
+      "count": 1476,
       "severity": "Critical",
       "page": "Add to Cart",
       "detail": "Add to Cart step failed"
     },
     "http_error:fnm": {
       "first_seen": "2026-08-25T06:42:09.162426+00:00",
-      "last_seen": "2026-12-31T10:28:44.988871+00:00",
-      "last_sent": "2026-12-31T10:28:44.988871+00:00",
-      "count": 617,
+      "last_seen": "2026-12-31T18:01:50.812415+00:00",
+      "last_sent": "2026-12-31T18:01:50.812415+00:00",
+      "count": 618,
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
-    },
-    "perf_critical:h50": {
-      "first_seen": "2026-12-31T17:53:36.497585+00:00",
-      "last_seen": "2026-12-31T17:53:36.497585+00:00",
-      "last_sent": "2026-12-31T17:53:36.497585+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "H50+ PDP",
-      "detail": "Mobile PageSpeed 49/100 \u2014 Reduce unused JavaScript \u2014 auth-components-rkXTPOk-.js (saves ~1.1s / 1721.4KB)"
-    },
-    "perf_critical:checkout": {
-      "first_seen": "2026-12-31T17:53:38.385291+00:00",
-      "last_seen": "2026-12-31T17:53:38.385291+00:00",
-      "last_sent": "2026-12-31T17:53:38.385291+00:00",
-      "count": 1,
-      "severity": "Critical",
-      "page": "Checkout",
-      "detail": "Mobile PageSpeed 36/100 \u2014 Reduce unused JavaScript \u2014 auth-components-rkXTPOk-.js (saves 1700.6KB)"
     }
   }
 }
