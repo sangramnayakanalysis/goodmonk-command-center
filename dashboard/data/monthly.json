@@ -1,131 +1,131 @@
 {
-  "generated_at": "2027-01-01T20:40:47+00:00",
+  "generated_at": "2027-01-01T22:11:52+00:00",
   "diagnostics": [
     {
-      "page": "Homepage",
-      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1655.4KB)",
-      "impact": "High",
-      "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 46
-    },
-    {
-      "page": "Homepage",
-      "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves 45.4KB)",
-      "impact": "High",
-      "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 46
-    },
-    {
-      "page": "Homepage",
-      "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
-      "impact": "High",
-      "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 46
-    },
-    {
       "page": "Checkout",
-      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1681.4KB)",
-      "impact": "Medium",
+      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1655.7KB)",
+      "impact": "High",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 54
+      "mobile_score": 39
     },
     {
       "page": "Checkout",
       "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves 45.4KB)",
-      "impact": "Medium",
+      "impact": "High",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 54
+      "mobile_score": 39
     },
     {
       "page": "Checkout",
       "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
-      "impact": "Medium",
+      "impact": "High",
       "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 54
+      "mobile_score": 39
     },
     {
       "page": "Family Nutrition Mix",
-      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves ~0.6s / 1676.3KB)",
+      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves ~0.8s / 1676.5KB)",
       "impact": "Medium",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 58
+      "mobile_score": 51
     },
     {
       "page": "Family Nutrition Mix",
       "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves ~0.1s / 45.7KB)",
       "impact": "Medium",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 58
+      "mobile_score": 51
     },
     {
       "page": "Family Nutrition Mix",
       "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
       "impact": "Medium",
       "fix": "Review the PageSpeed opportunity detail for this page.",
+      "mobile_score": 51
+    },
+    {
+      "page": "Protein PDP",
+      "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves 45.7KB)",
+      "impact": "Medium",
+      "fix": "Purge unused theme CSS; split per-template stylesheets.",
+      "mobile_score": 53
+    },
+    {
+      "page": "Protein PDP",
+      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves ~0.6s / 1676.4KB)",
+      "impact": "Medium",
+      "fix": "Code-split and remove unused app/theme JS bundles.",
+      "mobile_score": 53
+    },
+    {
+      "page": "Protein PDP",
+      "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
+      "impact": "Medium",
+      "fix": "Review the PageSpeed opportunity detail for this page.",
+      "mobile_score": 53
+    },
+    {
+      "page": "H50+ PDP",
+      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves ~0.8s / 1701.5KB)",
+      "impact": "Medium",
+      "fix": "Code-split and remove unused app/theme JS bundles.",
       "mobile_score": 58
     },
     {
       "page": "H50+ PDP",
-      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves ~0.5s / 1701.9KB)",
-      "impact": "Medium",
-      "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 64
-    },
-    {
-      "page": "H50+ PDP",
-      "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves ~0.1s / 45.7KB)",
+      "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves ~0.1s / 207.9KB)",
       "impact": "Medium",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 64
+      "mobile_score": 58
     },
     {
       "page": "H50+ PDP",
       "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
       "impact": "Medium",
       "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 64
+      "mobile_score": 58
     },
     {
       "page": "Collection / Shop",
-      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1680.9KB)",
+      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1680.6KB)",
       "impact": "Medium",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 68
+      "mobile_score": 67
     },
     {
       "page": "Collection / Shop",
       "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves 45.5KB)",
       "impact": "Medium",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 68
+      "mobile_score": 67
     },
     {
       "page": "Collection / Shop",
       "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
       "impact": "Medium",
       "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 68
+      "mobile_score": 67
     },
     {
-      "page": "Protein PDP",
-      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1680.6KB)",
-      "impact": "Low",
+      "page": "Homepage",
+      "issue": "Reduce unused JavaScript — auth-components-rkXTPOk-.js (saves 1655.4KB)",
+      "impact": "Medium",
       "fix": "Code-split and remove unused app/theme JS bundles.",
-      "mobile_score": 86
+      "mobile_score": 69
     },
     {
-      "page": "Protein PDP",
-      "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves 45.7KB)",
-      "impact": "Low",
+      "page": "Homepage",
+      "issue": "Reduce unused CSS — assests-BNtHHgLy.css (saves 45.4KB)",
+      "impact": "Medium",
       "fix": "Purge unused theme CSS; split per-template stylesheets.",
-      "mobile_score": 86
+      "mobile_score": 69
     },
     {
-      "page": "Protein PDP",
+      "page": "Homepage",
       "issue": "Avoid enormous network payloads — auth-components-rkXTPOk-.js",
-      "impact": "Low",
+      "impact": "Medium",
       "fix": "Review the PageSpeed opportunity detail for this page.",
-      "mobile_score": 86
+      "mobile_score": 69
     }
   ]
 }
