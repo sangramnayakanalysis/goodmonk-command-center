@@ -26,6 +26,33 @@
       "severity": "Critical",
       "page": "Family Nutrition Mix",
       "detail": "Load failure (HTTP 404, 0.5s)"
+    },
+    "perf_critical:homepage": {
+      "first_seen": "2027-01-01T06:38:29.195368+00:00",
+      "last_seen": "2027-01-01T06:38:29.195368+00:00",
+      "last_sent": "2027-01-01T06:38:29.195368+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Homepage",
+      "detail": "Mobile PageSpeed 49/100 \u2014 Reduce unused JavaScript \u2014 auth-components-rkXTPOk-.js (saves 1655.8KB)"
+    },
+    "perf_critical:fnm": {
+      "first_seen": "2027-01-01T06:38:30.998302+00:00",
+      "last_seen": "2027-01-01T06:38:30.998302+00:00",
+      "last_sent": "2027-01-01T06:38:30.998302+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Family Nutrition Mix",
+      "detail": "Mobile PageSpeed 49/100 \u2014 Reduce unused JavaScript \u2014 auth-components-rkXTPOk-.js (saves ~0.6s / 1701.8KB)"
+    },
+    "perf_critical:checkout": {
+      "first_seen": "2027-01-01T06:38:32.224139+00:00",
+      "last_seen": "2027-01-01T06:38:32.224139+00:00",
+      "last_sent": "2027-01-01T06:38:32.224139+00:00",
+      "count": 1,
+      "severity": "Critical",
+      "page": "Checkout",
+      "detail": "Mobile PageSpeed 36/100 \u2014 Reduce unused JavaScript \u2014 auth-components-rkXTPOk-.js (saves 1655.9KB)"
     }
   }
 }
